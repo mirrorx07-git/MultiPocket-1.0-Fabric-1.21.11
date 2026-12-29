@@ -6,7 +6,7 @@
 
 `Minecraft Java 1.21.11` · `Fabric` · `Single-player`
 
-**[Download the latest release](../../releases/latest)** ·
+**[Download the latest release](https://github.com/mirrorx07-git/MultiPocket-1.0-Fabric-1.21.11/tree/main/MultiPocket-1.0-Fabric-1.21.11)** ·
 [Features](#features) · [Installation](#installation) · [Commands](#commands) · [Compatibility](#compatibility)
 
 </div>
