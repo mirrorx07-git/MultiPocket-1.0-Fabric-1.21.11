@@ -25,4 +25,4 @@ Minecraft Java 1.21.11, Fabric, single-player.
 
 Forge and NeoForge ports for 1.21.11 and additional Fabric, Forge and NeoForge builds for Minecraft 26.3 and 26.4 are planned. Each build will be released after porting and testing. No release date is set.
 
-See SETUP-GUIDE.txt for launcher-specific setup instructions.
+See Setup Guide.txt for launcher-specific setup instructions.
