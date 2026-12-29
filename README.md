@@ -79,7 +79,7 @@ Spawner chunks can remain loaded so production continues without a nearby player
 ## Troubleshooting
 
 - **The game will not start:** Check the Minecraft version, Fabric Loader, Fabric API and Java version. Remove duplicate mod JARs.
-- **The menu does not open:** Confirm the datapack is in the correct world's `datapacks/` folder. Use `/datapack list` and try `/trigger wp_menu set 8`.
+- **The menu does not open:** Confirm the datapack is in the correct world's `datapacks/` folder. Use `/datapack list` and try `/open multipocket`.
 - **A log file is missing:** Look in the active world's `datapacks/MultiPocket-logs/` folder after using a supported menu action. Check the game log for file permission errors.
 - **Performance is low:** Check render and simulation distance and the number of forced spawner chunks.
 
