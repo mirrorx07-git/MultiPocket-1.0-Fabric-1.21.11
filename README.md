@@ -8,7 +8,7 @@ A feature-packed utility mod for **Minecraft Java Edition 1.21.11**, built with 
 
 <p>
   <a href="https://github.com/mirrorx07-git/MultiPocket-1.0-Fabric-1.21.11/releases/download/MultiPocket/MultiPocket-1.0-Fabric-1.21.11.zip"><img src="https://img.shields.io/badge/⬇_Download-Latest_Release-45A049?style=for-the-badge" alt="Download latest release"></a>
-  <a href="https://www.minecraft.net/en-us"><img src="https://img.shields.io/badge/Minecraft-1.21.11-3C8527?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.11">></a>
+  <a href="https://www.minecraft.net/en-us"><img src="https://img.shields.io/badge/Minecraft-1.21.11-3C8527?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.11"></a>
   <img src="https://img.shields.io/badge/Mod_Loader-Fabric-DBD0B4?style=for-the-badge&logo=fabric&logoColor=black" alt="Fabric">
   <img src="https://img.shields.io/badge/Release-1.0-blue?style=for-the-badge" alt="Version 1.0">
   <img src="https://img.shields.io/badge/Java-21%2B-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21+">
