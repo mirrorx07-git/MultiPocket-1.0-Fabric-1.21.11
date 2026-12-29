@@ -40,7 +40,6 @@ MultiPocket brings a dollar economy, inventory-based shops, homes, random telepo
 - **Always Show Money ON** keeps your balance at the top of the screen.
 - **Always Show Money OFF** shows the balance while you hold Tab.
 - Supported actions display a private, chat-style notice for three seconds.
-- MultiPocket hides the `Triggered [wp_menu]` success messages from chat.
 
 ## Installation
 
@@ -63,7 +62,7 @@ The release ZIP includes Fabric API, the MultiPocket mod, the world datapack and
 6. Launch Fabric 1.21.11 and open your world.
 7. Type `/open multipocket` in chat.
 
-Keep the datapack ZIP compressed. For launcher-specific steps, read `SETUP-GUIDE.txt` included in the release.
+Keep the datapack ZIP compressed. For launcher-specific steps, read `Setup Guide.txt` included in the release.
 
 ### Folder layout
 
