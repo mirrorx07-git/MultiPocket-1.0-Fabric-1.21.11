@@ -83,7 +83,6 @@ Minecraft instance/
 | Command or key           | Action                                             |
 | ------------------------ | -------------------------------------------------- |
 | `/open multipocket`      | Open the main inventory menu.                      |
-| `/trigger wp_menu set 8` | Open the main menu using the datapack trigger.     |
 | **G**                    | Open the menu if you have configured a G shortcut. |
 | **Tab**                  | Reveal the balance while Always Show Money is OFF. |
 | **Esc**                  | Close the current inventory menu.                  |
