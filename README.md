@@ -1,142 +1,276 @@
 <div align="center">
 
-# MultiPocket 1.0
+# 🧭 MultiPocket
 
-**Your Minecraft economy, homes and spawners in one inventory menu.**
+### Your Minecraft economy, homes & spawners — all in one inventory menu.
 
-`Minecraft Java 1.21.11` · `Fabric` · `Single-player`
+A feature-packed utility mod for **Minecraft Java Edition 1.21.11**, built with **Fabric** and designed for **single-player worlds**.
 
-**[Download the latest release](https://github.com/mirrorx07-git/MultiPocket-1.0-Fabric-1.21.11/tree/main/MultiPocket-1.0-Fabric-1.21.11)** ·
-[Features](#features) · [Installation](#installation) · [Commands](#commands) · [Compatibility](#compatibility)
+<p>
+  <a href="https://github.com/mirrorx07-git/MultiPocket-1.0-Fabric-1.21.11/tree/main/MultiPocket-1.0-Fabric-1.21.11"><img src="https://img.shields.io/badge/⬇_Download-Latest_Release-45A049?style=for-the-badge" alt="Download latest release"></a>
+  <img src="https://img.shields.io/badge/Minecraft-1.21.11-3C8527?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.11">
+  <img src="https://img.shields.io/badge/Mod_Loader-Fabric-DBD0B4?style=for-the-badge&logo=fabric&logoColor=black" alt="Fabric">
+  <img src="https://img.shields.io/badge/Release-1.0.6-blue?style=for-the-badge" alt="Version 1.0.6">
+  <img src="https://img.shields.io/badge/Java-21%2B-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21+">
+</p>
+
+<p>
+  <a href="#-features">Features</a> ·
+  <a href="#-installation">Installation</a> ·
+  <a href="#-commands--controls">Commands & Controls</a> ·
+  <a href="#-spawner-system">Spawner System</a> ·
+  <a href="#-compatibility">Compatibility</a> ·
+  <a href="#-troubleshooting">Troubleshooting</a>
+</p>
 
 </div>
 
 ---
 
-## Overview
+## 🌌 Overview
 
-MultiPocket brings a dollar economy, inventory-based shops, homes, random teleport and customizable virtual spawners to your Minecraft world. Open the menu, choose an action and get back to playing.
+**MultiPocket** brings a complete collection of economy and world utilities into one convenient inventory interface.
 
-**Current release:** 1.0.6 for Fabric 1.21.11.
+Manage your dollar balance, shop for items, sell loot, save home locations, teleport across the Overworld, and build a customizable virtual spawner system — without leaving the game to manage separate menus.
 
-## Features
+> **One menu. More control. A better Minecraft experience.**
 
-| Feature             | What you can do                                                                                               |
-| ------------------- | ------------------------------------------------------------------------------------------------------------- |
-| **Shop**            | Browse categories, see buy and sell prices, and purchase items with your balance.                             |
-| **Sell**            | Deposit items in a 54-slot chest and click Sell repeatedly without closing the menu.                          |
-| **Sell Info**       | Browse selling prices in a read-only inventory.                                                               |
-| **Homes**           | Save, visit, replace and delete up to eight home points.                                                      |
-| **Random Teleport** | Find a random destination in the Overworld.                                                                   |
-| **Spawners**        | Stack spawners, filter individual drops, collect or sell stored items and claim XP.                           |
-| **Hoppers**         | Place a hopper directly below a spawner for automatic drop output. Toggle Auto Hopper in the spawner menu.    |
-| **Mending**         | Collected spawner XP repairs damaged Mending gear in your inventory before adding leftover XP to your XP bar. |
-| **Settings**        | Toggle hostile spawning, Full Bright, Fog Clear and the always-visible money display.                         |
-| **Sounds**          | Hear different effects for item purchases and sales, teleports, home actions and setting toggles.             |
-| **Activity logs**   | Keep daily, timestamped records of supported menu actions in your world folder.                               |
+<details>
+<summary><strong>📌 Project information</strong></summary>
 
-### A cleaner HUD and chat
+| Detail | Information |
+|---|---|
+| Current Release | **1.0.6** |
+| Minecraft | **Java Edition 1.21.11** |
+| Mod Loader | **Fabric** |
+| Java Requirement | **Java 21 or newer** |
+| Intended Environment | **Single-player** |
+| Multiplayer | Not supported by this build |
+| Forge / NeoForge | Planned |
 
-- **Always Show Money ON** keeps your balance at the top of the screen.
-- **Always Show Money OFF** shows the balance while you hold Tab.
-- Supported actions display a private, chat-style notice for three seconds.
+</details>
 
-## Installation
+## ✨ Features
+
+<table>
+<tr>
+<td width="50%">
+
+### 🛒 Economy & Shop
+Browse item categories, check buy and sell prices, and purchase items using your in-game dollar balance.
+
+### 💰 Sell Inventory
+Sell items through a **54-slot chest menu**. Click Sell repeatedly to complete multiple sales without closing the interface.
+
+### 📊 Sell Info
+Explore item selling prices in a read-only inventory menu before deciding what to sell.
+
+### 🏠 Homes
+Save, visit, replace, and delete up to **8 home points**. Keep your favorite locations close at hand.
+
+### 🌍 Random Teleport
+Travel to a random destination in the **Overworld** and discover somewhere new.
+
+</td>
+<td width="50%">
+
+### 🧱 Virtual Spawners
+Stack spawners, customize individual drop filters, collect or sell stored items, and claim stored XP.
+
+### 📥 Auto Hopper
+Place a hopper directly beneath a spawner and enable **Auto Hopper** to automatically route drops into it.
+
+### ✨ Mending XP
+Collected spawner XP repairs damaged **Mending** gear in your inventory before any remaining XP is added to your XP bar.
+
+### ⚙️ Custom Settings
+Toggle hostile mob spawning, Full Bright, Fog Clear, and an always-visible money display.
+
+### 🔊 Interactive Sounds
+Enjoy different sound effects for purchases, sales, teleports, home actions, and setting changes.
+
+### 📝 Activity Logs
+Keep daily, timestamped records of supported menu actions directly in your world folder.
+
+</td>
+</tr>
+</table>
+
+## 🎮 A Cleaner HUD & Chat
+
+MultiPocket offers convenient balance visibility and lightweight in-game feedback.
+
+| Setting / Control | Behavior |
+|---|---|
+| **Always Show Money — ON** | Keep your balance displayed at the top of the screen. |
+| **Always Show Money — OFF** | Reveal your balance while holding `Tab`. |
+| **Action notices** | Supported actions display a private, chat-style notice for 3 seconds. |
+
+## 📦 Installation
 
 ### Requirements
 
 - Minecraft **Java Edition 1.21.11**
-- **Fabric Loader** for 1.21.11
-- **Fabric API** for 1.21.11
+- **Fabric Loader** for Minecraft 1.21.11
+- **Fabric API** for Minecraft 1.21.11
 - **Java 21 or newer**
 
-The release ZIP includes Fabric API, the MultiPocket mod, the world datapack and a setup guide.
+The release ZIP includes the MultiPocket mod, Fabric API, the world datapack, and a setup guide.
 
-### Setup
+### Quick setup
 
-1. Download `MultiPocket-1.0.6-Fabric-1.21.11.zip` from [Releases](../../releases/latest).
-2. Extract the ZIP.
-3. Copy both JAR files from `mods/` into the `mods/` folder of your Fabric 1.21.11 instance.
-4. Copy `datapacks/MultiPocket-1.21.11.zip` into `saves/<world>/datapacks/`.
-5. Remove older Waypoint or MultiPocket versions and keep only one Fabric API version.
-6. Launch Fabric 1.21.11 and open your world.
-7. Type `/open multipocket` in chat.
+1. Download **`MultiPocket-1.0.6-Fabric-1.21.11.zip`** from [Latest Releases](../../releases/latest).
+2. Extract the downloaded ZIP.
+3. Copy both JAR files from the included `mods/` folder into your Fabric 1.21.11 instance's `mods/` folder.
+4. Copy `datapacks/MultiPocket-1.21.11.zip` into your selected world's `datapacks/` folder.
+5. Remove older Waypoint or MultiPocket versions. Keep only one Fabric API version and one MultiPocket JAR.
+6. Launch Minecraft with Fabric 1.21.11 and open your world.
+7. Open the MultiPocket menu with:
 
-Keep the datapack ZIP compressed. For launcher-specific steps, read `Setup Guide.txt` included in the release.
+   ```mcfunction
+   /open multipocket
+   ```
 
-### Folder layout
+**Important:** Keep the datapack ZIP compressed. Do not extract it inside the world's `datapacks/` folder.
+
+For launcher-specific installation steps, refer to **`Setup Guide.txt`**, included in the release ZIP.
+
+### 📁 Folder layout
 
 ```text
 Minecraft instance/
 ├── mods/
 │   ├── MultiPocket-1.0.6.jar
 │   └── fabric-api-0.141.7+1.21.11.jar
+│
 └── saves/
     └── <world>/
         └── datapacks/
             └── MultiPocket-1.21.11.zip
 ```
 
-## Commands
+## ⌨️ Commands & Controls
 
-| Command or key           | Action                                             |
-| ------------------------ | -------------------------------------------------- |
-| `/open multipocket`      | Open the main inventory menu.                      |
-| **G**                    | Open the menu if you have configured a G shortcut. |
-| **Tab**                  | Reveal the balance while Always Show Money is OFF. |
-| **Esc**                  | Close the current inventory menu.                  |
+| Command / Key | Action |
+|---|---|
+| `/open multipocket` | Open the main MultiPocket inventory menu. |
+| `G` | Open the menu if you have configured a G-key shortcut. |
+| `Tab` | Reveal your balance when Always Show Money is OFF. |
+| `Esc` | Close the current inventory menu. |
 
-## Using spawners
+## 🧱 Spawner System
 
-1. Buy a spawner in **Shop** and place it in your world.
-2. Right-click it to open storage and view drops and XP.
+Build your own configurable spawner setup with MultiPocket's virtual spawner features.
+
+### Getting started
+
+1. Purchase a spawner through the **Shop** menu.
+2. Place it in your world and right-click it to open its storage interface.
 3. Use the drop filter to choose which items it produces.
 4. Sneak and right-click with a matching spawner to stack it.
-5. Place a hopper directly below the spawner and enable **Auto Hopper** for automatic output.
+5. Place a hopper directly underneath and enable **Auto Hopper** for automatic drop output.
+6. Collect or sell stored drops and claim the spawner's XP when needed.
 
-Iron, diamond and netherite pickaxes recover a MultiPocket spawner with its stored contents. Silk Touch is not required.
+### Spawner recovery
 
-> **Performance note:** Placed spawners can keep chunks loaded. More loaded chunks consume CPU and memory, so the number of spawners matters.
+- Iron, diamond, and netherite pickaxes can recover a MultiPocket spawner with its stored contents.
+- **Silk Touch is not required.**
 
-## Activity logs
+> ⚠️ **Performance note:** Placed spawners can keep chunks loaded. More loaded chunks consume additional CPU and memory. For best performance, keep your spawner setup within your system's capabilities.
 
-Daily logs are created after supported menu actions.
+## 📝 Activity Logs
+
+MultiPocket creates daily logs after supported menu actions.
+
+**Log directory:**
 
 ```text
 saves/<world>/datapacks/MultiPocket-logs/YYYY-MM-DD.txt
 ```
 
-Dates and times use your computer's local clock. Logs include menu purchases, sales, home actions, teleport requests and observed destinations, and settings changes. Home saves and settings record the requested action. Commands entered outside the menus are not currently logged.
+### Logged actions
 
-## Compatibility
+- Shop purchases and sales
+- Home actions
+- Teleport requests and observed destinations
+- Settings changes
 
-| Minecraft | Fabric    | Forge   | NeoForge |
-| --------- | --------- | ------- | -------- |
-| 1.21.11   | Available | Planned | Planned  |
-| 26.3      | Planned   | Planned | Planned  |
-| 26.4      | Planned   | Planned | Planned  |
+Dates and times use your computer's local clock. Home saves and setting changes record the requested action. Commands entered outside MultiPocket menus are not currently logged.
 
-**Coming soon:** Additional loader and Minecraft versions are planned. Each needs its own port and testing. Release dates will be announced when builds are ready.
+## 🧩 Compatibility
 
-The current release targets single-player Fabric. Multiplayer, Forge and NeoForge are not supported by this build.
+| Minecraft Version | Fabric | Forge | NeoForge |
+|---|---|---|---|
+| **1.21.11** | 🟢 Available | 🟡 Planned | 🟡 Planned |
+| **26.3** | 🟡 Planned | 🟡 Planned | 🟡 Planned |
+| **26.4** | 🟡 Planned | 🟡 Planned | 🟡 Planned |
 
-## Troubleshooting
+**Current build:** Fabric 1.21.11, single-player.
 
-- **Game does not start:** Check the Minecraft, Fabric Loader, Fabric API and Java versions. Remove duplicate mod JARs.
-- **Menu does not open:** Run `/datapack list` in the world and confirm the MultiPocket datapack is enabled. Try `/open multipocket`.
-- **No activity log:** Perform a supported menu action, then check the world's `datapacks/MultiPocket-logs/` folder and its write permissions.
-- **Low performance:** Check render distance and the number of forced spawner chunks.
+Additional Minecraft versions and loaders are planned. Each requires a separate port and testing; release dates will be announced when builds are ready.
 
-## Reporting issues
+**Multiplayer, Forge, and NeoForge are not supported by the current release.**
 
-Open a GitHub issue with your Minecraft version, Fabric Loader version, MultiPocket version, steps to reproduce and relevant excerpts from `logs/latest.log`. Remove personal information before sharing logs.
+## 🛠️ Troubleshooting
+
+<details>
+<summary><strong>❌ Minecraft won't launch</strong></summary>
+
+- Verify Minecraft is **1.21.11**.
+- Check Fabric Loader and Fabric API compatibility.
+- Ensure Java **21 or newer** is installed.
+- Remove duplicate MultiPocket or Fabric API JARs.
+</details>
+
+<details>
+<summary><strong>📂 The menu won't open</strong></summary>
+
+- Confirm the datapack is inside the correct world's `datapacks/` folder.
+- Run `/datapack list` and check that MultiPocket is enabled.
+- Try `/open multipocket` again.
+</details>
+
+<details>
+<summary><strong>📝 Activity logs aren't appearing</strong></summary>
+
+- Perform a supported menu action to trigger logging.
+- Check `saves/<world>/datapacks/MultiPocket-logs/`.
+- Verify the game has permission to write to the world folder.
+</details>
+
+<details>
+<summary><strong>🐌 Minecraft performance is low</strong></summary>
+
+- Review render distance and simulation distance.
+- Reduce the number of spawner chunks being kept loaded.
+- Avoid running more spawners than your system can comfortably handle.
+</details>
+
+## 🐛 Reporting Issues
+
+Found a bug, unexpected behavior, or a problem with installation?
+
+**[Open a GitHub Issue](../../issues)** and include:
+
+- Minecraft version
+- Fabric Loader version
+- MultiPocket version
+- Steps to reproduce the issue
+- Relevant excerpts from `logs/latest.log` or a crash report
+
+Please remove private information before sharing logs.
 
 ---
 
 <div align="center">
 
-**MultiPocket 1.0** · Minecraft Java Edition
+## 🧭 MultiPocket
 
-[Download](../../releases/latest) · [Report an issue](../../issues)
+**Your economy. Your world. Your way.**
+
+<a href="../../releases/latest"><strong>⬇ Download Latest Release</strong></a> ·
+<a href="../../issues"><strong>🐛 Report an Issue</strong></a>
+
+<sub>MultiPocket 1.0.6 · Minecraft Java Edition 1.21.11 · Fabric</sub>
 
 </div>
