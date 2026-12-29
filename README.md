@@ -10,7 +10,7 @@ A feature-packed utility mod for **Minecraft Java Edition 1.21.11**, built with 
   <a href="https://github.com/mirrorx07-git/MultiPocket-1.0-Fabric-1.21.11/tree/main/MultiPocket-1.0-Fabric-1.21.11"><img src="https://img.shields.io/badge/⬇_Download-Latest_Release-45A049?style=for-the-badge" alt="Download latest release"></a>
   <img src="https://img.shields.io/badge/Minecraft-1.21.11-3C8527?style=for-the-badge&logo=minecraft&logoColor=white" alt="Minecraft 1.21.11">
   <img src="https://img.shields.io/badge/Mod_Loader-Fabric-DBD0B4?style=for-the-badge&logo=fabric&logoColor=black" alt="Fabric">
-  <img src="https://img.shields.io/badge/Release-1.0.6-blue?style=for-the-badge" alt="Version 1.0.6">
+  <img src="https://img.shields.io/badge/Release-1.0-blue?style=for-the-badge" alt="Version 1.0">
   <img src="https://img.shields.io/badge/Java-21%2B-orange?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21+">
 </p>
 
@@ -40,13 +40,13 @@ Manage your dollar balance, shop for items, sell loot, save home locations, tele
 
 | Detail | Information |
 |---|---|
-| Current Release | **1.0.6** |
+| Current Release | **1.0** |
 | Minecraft | **Java Edition 1.21.11** |
 | Mod Loader | **Fabric** |
 | Java Requirement | **Java 21 or newer** |
 | Intended Environment | **Single-player** |
-| Multiplayer | Not supported by this build |
-| Forge / NeoForge | Planned |
+| Multiplayer |  **Support** |
+| Forge / NeoForge | **Planned** |
 
 </details>
 
@@ -119,7 +119,7 @@ The release ZIP includes the MultiPocket mod, Fabric API, the world datapack, an
 
 ### Quick setup
 
-1. Download **`MultiPocket-1.0.6-Fabric-1.21.11.zip`** from [Latest Releases](../../releases/latest).
+1. Download **`MultiPocket-1.0-Fabric-1.21.11.zip`** from [Latest Releases](../../releases/latest).
 2. Extract the downloaded ZIP.
 3. Copy both JAR files from the included `mods/` folder into your Fabric 1.21.11 instance's `mods/` folder.
 4. Copy `datapacks/MultiPocket-1.21.11.zip` into your selected world's `datapacks/` folder.
@@ -140,7 +140,7 @@ For launcher-specific installation steps, refer to **`Setup Guide.txt`**, includ
 ```text
 Minecraft instance/
 ├── mods/
-│   ├── MultiPocket-1.0.6.jar
+│   ├── MultiPocket-1.0.jar
 │   └── fabric-api-0.141.7+1.21.11.jar
 │
 └── saves/
@@ -271,6 +271,6 @@ Please remove private information before sharing logs.
 <a href="../../releases/latest"><strong>⬇ Download Latest Release</strong></a> ·
 <a href="../../issues"><strong>🐛 Report an Issue</strong></a>
 
-<sub>MultiPocket 1.0.6 · Minecraft Java Edition 1.21.11 · Fabric</sub>
+<sub>MultiPocket 1.0 · Minecraft Java Edition 1.21.11 · Fabric</sub>
 
 </div>
